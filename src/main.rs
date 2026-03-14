@@ -1,3 +1,3 @@
 fn main() {
-    println!("Cześć świecie!")
+    println!("Cześć świecie!");
 }
